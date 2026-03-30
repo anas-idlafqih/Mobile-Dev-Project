@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide Complet des Services - Assistance Informatique à Domicile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 30px;
+        }
+        
+        h1 {
+            color: #007bff;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+        }
+        
+        h2 {
+            color: #007bff;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        
+        h3 {
+            color: #0056b3;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        
+        .service-box {
+            background: #f9f9f9;
+            border-left: 4px solid #007bff;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .service-box h3 {
+            color: #007bff;
+            margin-top: 0;
+        }
+        
+        .methods {
+            background: #f0f7ff;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .method-item {
+            background: white;
+            padding: 10px 15px;
+            margin: 8px 0;
+            border-left: 3px solid #28a745;
+            border-radius: 3px;
+        }
+        
+        .endpoints {
+            background: #fff3cd;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .endpoint-item {
+            background: white;
+            padding: 10px 15px;
+            margin: 8px 0;
+            border-left: 3px solid #fd7e14;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        
+        .use-case {
+            background: #e8f5e9;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .use-case h4 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+        
+        .role-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin: 5px 5px 5px 0;
+        }
+        
+        .role-client {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+        
+        .role-provider {
+            background: #f3e5f5;
+            color: #7b1fa2;
+        }
+        
+        .role-admin {
+            background: #fff3e0;
+            color: #e65100;
+        }
+        
+        .table-of-contents {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 40px;
+        }
+        
+        .table-of-contents ol {
+            margin-left: 20px;
+        }
+        
+        .table-of-contents li {
+            margin: 8px 0;
+        }
+        
+        .table-of-contents a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        
+        .table-of-contents a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #e0e0e0;
+            color: #999;
+            font-size: 0.9em;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            .service-box, .methods, .endpoints, .use-case {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>📱 Guide Complet des Services</h1>
+            <p class="subtitle">Plateforme d'Assistance Informatique à Domicile</p>
+            <p style="margin-top: 10px; color: #999;">Version 1.0 - Mars 2026</p>
+        </header>
+        
+        <!-- Statistics -->
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">12</div>
+                <div class="stat-label">Services</div>
+            </div>
+            <div class="stat-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="stat-number">47</div>
+                <div class="stat-label">Fichiers</div>
+            </div>
+            <div class="stat-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Endpoints API</div>
+            </div>
+            <div class="stat-card" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                <div class="stat-number">3</div>
+                <div class="stat-label">Rôles</div>
+            </div>
+        </div>
+        
+        <!-- Table of Contents -->
+        <div class="table-of-contents">
+            <h3>📋 Table des matières</h3>
+            <ol>
+                <li><a href="#user">UserService - Gestion des utilisateurs</a></li>
+                <li><a href="#ticket">TicketService - Tickets de service</a></li>
+                <li><a href="#assignment">TicketAssignmentService - Assignations</a></li>
+                <li><a href="#comment">TicketCommentService - Commentaires</a></li>
+                <li><a href="#feedback">FeedbackService - Retours client</a></li>
+                <li><a href="#mission">MissionService - Missions internes</a></li>
+                <li><a href="#payment">PaymentService - Paiements</a></li>
+                <li><a href="#notification">NotificationService - Notifications</a></li>
+                <li><a href="#kb">KnowledgeBaseService - Base de connaissances</a></li>
+                <li><a href="#provider">ProviderService - Gestion prestataires</a></li>
+                <li><a href="#rating">RatingService - Système d'évaluation</a></li>
+                <li><a href="#dashboard">DashboardService - Analytics</a></li>
+            </ol>
+        </div>
+        
+        <!-- UserService -->
+        <h2 id="user">1️⃣ UserService - Gestion des Utilisateurs</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Gérer les comptes utilisateurs, l'authentification et les profils pour tous les rôles (Client, Technicien, Admin).</p>
+            
+            <h3>👥 Rôles concernés</h3>
+            <div>
+                <span class="role-badge role-client">CLIENT</span>
+                <span class="role-badge role-provider">TECHNICIEN</span>
+                <span class="role-badge role-admin">ADMIN</span>
+            </div>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>createUser(User)</strong> - Créer un nou utilisateur</div>
+                <div class="method-item">✅ <strong>getUserByEmail(String)</strong> - Authentification par email</div>
+                <div class="method-item">✅ <strong>updateUser(Long, User)</strong> - Modifier le profil</div>
+                <div class="method-item">✅ <strong>deactivateUser/activateUser</strong> - Activer/désactiver compte</div>
+                <div class="method-item">✅ <strong>usernameExists/emailExists</strong> - Vérifier disponibilité</div>
+            </div>
+            
+            <div class="endpoints">
+                <h4>🌐 Endpoints API</h4>
+                <div class="endpoint-item">POST /api/users - Créer utilisateur</div>
+                <div class="endpoint-item">GET /api/users/{id} - Récupérer profil</div>
+                <div class="endpoint-item">PUT /api/users/{id} - Modifier profil</div>
+                <div class="endpoint-item">GET /api/users/email/{email} - Rechercher par email</div>
+                <div class="endpoint-item">DELETE /api/users/{id} - Supprimer utilisateur</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p><strong>Scénario :</strong> Un client s'inscrit sur la plateforme</p>
+                <ul>
+                    <li>1. POST /api/users avec { username, email, password, fullName, phone }</li>
+                    <li>2. UserService vérifie que l'email n'existe pas (emailExists())</li>
+                    <li>3. Le compte est créé avec le rôle par défaut "CLIENT"</li>
+                    <li>4. L'utilisateur peut maintenant se connecter</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- TicketService -->
+        <h2 id="ticket">2️⃣ TicketService - Tickets de Service (Cœur du système)</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Gérer les demandes de service (tickets) - LE système central type Uber pour les interventions informatiques à domicile.</p>
+            
+            <h3>👥 Rôles concernés</h3>
+            <div>
+                <span class="role-badge role-client">CLIENT demande</span>
+                <span class="role-badge role-provider">TECHNICIEN reçoit</span>
+                <span class="role-badge role-admin">ADMIN supervise</span>
+            </div>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>createTicket(Ticket)</strong> - Cliente crée une demande</div>
+                <div class="method-item">✅ <strong>assignTicketToTechnician</strong> - Assigner à un technicien</div>
+                <div class="method-item">✅ <strong>resolveTicket/closeTicket</strong> - Résoudre/fermer ticket</div>
+                <div class="method-item">✅ <strong>getTicketsByStatus/Priority/Severity</strong> - Filtrer tickets</div>
+                <div class="method-item">✅ <strong>getTicketsByTechnicianId</strong> - Tickets d'un technicien</div>
+            </div>
+            
+            <div class="endpoints">
+                <h4>🌐 Endpoints API</h4>
+                <div class="endpoint-item">POST /api/tickets - Créer ticket</div>
+                <div class="endpoint-item">GET /api/tickets/{id} - Détails ticket</div>
+                <div class="endpoint-item">GET /api/tickets/client/{clientId} - Mes tickets</div>
+                <div class="endpoint-item">GET /api/tickets/technician/{techId} - Assignés à moi</div>
+                <div class="endpoint-item">PUT /api/tickets/{id}/assign/{techId} - Assigner</div>
+                <div class="endpoint-item">PUT /api/tickets/{id}/resolve - Résoudre</div>
+                <div class="endpoint-item">PUT /api/tickets/{id}/close - Fermer</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p><strong>Scénario :</strong> Un client demande une assistance urgent</p>
+                <ul>
+                    <li>1. POST /api/tickets avec { clientId, title: "PC ne démarre pas", priority: "HIGH" }</li>
+                    <li>2. Généré avec ticketNumber unique (TKT-xxxxx)</li>
+                    <li>3. Status "OPEN", un NotificationService alerte les techniciens disponibles</li>
+                    <li>4. Admin ou TicketAssignmentService assigne au meilleur technicien</li>
+                    <li>5. PUT /api/tickets/{id}/resolve avec description de la solution</li>
+                    <li>6. Cliente peut évaluer le service (RatingService)</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- TicketAssignmentService -->
+        <h2 id="assignment">3️⃣ TicketAssignmentService - Gestion des Assignations</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Gérer l'attribution des tickets aux techniciens et suivre l'état de chaque assignation.</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>createAssignment</strong> - Assigner un ticket à un technicien</div>
+                <div class="method-item">✅ <strong>markAsCompleted</strong> - Marquer assignation terminée</div>
+                <div class="method-item">✅ <strong>getActiveAssignmentsForTechnician</strong> - Tâches en cours</div>
+                <div class="method-item">✅ <strong>updateAssignment</strong> - Modifier notes/statut</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p>Suivi détaillé : Quand Ticket#1 est assigné au Tech#5, on crée TicketAssignment avec status "ASSIGNED" et assignedAt timestamp.</p>
+            </div>
+        </div>
+        
+        <!-- TicketCommentService -->
+        <h2 id="comment">4️⃣ TicketCommentService - Commentaires & Discussion</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Gérer la communication entre clients et techniciens via commentaires sur les tickets (publics ou internes).</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>addComment</strong> - Ajouter un commentaire/message</div>
+                <div class="method-item">✅ <strong>getPublicComments</strong> - Messages visibles par client</div>
+                <div class="method-item">✅ <strong>getInternalComments</strong> - Notes privées du team IT</div>
+                <div class="method-item">✅ <strong>updateComment</strong> - Modifier un message</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p><strong>Scénario :</strong> Communication en temps réel</p>
+                <ul>
+                    <li>Cliente : "Erreur écran bleu 0x7C" (commentaire public)</li>
+                    <li>Technicien ajout commentaire interne "Problème RAM, déjà vu 3x cette semaine"</li>
+                    <li>Technicien répond au cliente "Vérification mémoire en cours..."</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- FeedbackService -->
+        <h2 id="feedback">5️⃣ FeedbackService - Retours & Satisfaction</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Collecter les avis de satisfaction et retours sur la qualité du service après chaque intervention.</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>createFeedback</strong> - Soumettre un avis</div>
+                <div class="method-item">✅ <strong>getFeedbackByTicket</strong> - Avis pour une intervention</div>
+                <div class="method-item">✅ <strong>updateFeedbackStatus</strong> - Marquer comme traitée</div>
+                <div class="method-item">✅ <strong>getAverageRating</strong> - Évaluation moyenne d'un utilisateur</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p>Après que le ticket soit résolu, le cliente peut laisser un avis : "Excellent service, problème résolu rapidement ⭐5/5"</p>
+            </div>
+        </div>
+        
+        <!-- MissionService -->
+        <h2 id="mission">6️⃣ MissionService - Missions Internes de l'Équipe IT</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Gérer les tâches internes (maintenance, formation, documentation) pour l'équipe IT - distinct des tickets clients.</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>createMission</strong> - Créer une tâche interne</div>
+                <div class="method-item">✅ <strong>updateMissionProgress</strong> - Indiquer avancement %</div>
+                <div class="method-item">✅ <strong>updateMissionStatus</strong> - Changer statut (EN_COURS, FAIT)</div>
+                <div class="method-item">✅ <strong>getMissionsByUser</strong> - Mes tâches</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p>Admin crée mission : "Mettre à jour la KB avec solutions Windows 11". Équipe met à jour progressivement et marque complète.</p>
+            </div>
+        </div>
+        
+        <!-- PaymentService -->
+        <h2 id="payment">7️⃣ PaymentService - Gestion des Paiements</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Traiter les paiements clients pour les services, générer factures et gérer transactions en devises locales (MAD).</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>createPayment</strong> - Enregistrer paiement</div>
+                <div class="method-item">✅ <strong>processPayment</strong> - Valider/traiter paiement</div>
+                <div class="method-item">✅ <strong>cancelPayment</strong> - Annuler transaction</div>
+                <div class="method-item">✅ <strong>getPaymentsByUser</strong> - Historique de payes</div>
+                <div class="method-item">✅ <strong>getTotalRevenue</strong> - Revenus totaux</div>
+            </div>
+            
+            <div class="endpoints">
+                <h4>🌐 Endpoints API</h4>
+                <div class="endpoint-item">POST /api/payments - Payer</div>
+                <div class="endpoint-item">GET /api/payments/user/{userId} - Mes paiements</div>
+                <div class="endpoint-item">PUT /api/payments/{id}/process - Traiter</div>
+                <div class="endpoint-item">PUT /api/payments/{id}/cancel - Annuler</div>
+            </div>
+        </div>
+        
+        <!-- NotificationService -->
+        <h2 id="notification">8️⃣ NotificationService - Système de Notifications</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Envoyer des alertes temps réel aux utilisateurs sur les événements critiques (nouveau ticket, assignation, paiement).</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>sendNotification</strong> - Envoyer alerte</div>
+                <div class="method-item">✅ <strong>notifyProviderNewRequest</strong> - Alerte nouveau ticket</div>
+                <div class="method-item">✅ <strong>notifyTicketAssigned</strong> - Vous êtes assigné</div>
+                <div class="method-item">✅ <strong>getUnreadNotifications</strong> - Mes alertes non lues</div>
+                <div class="method-item">✅ <strong>markAsRead</strong> - Marquer comme lu</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p>Cliente crée ticket → NotificationService envoie : "Nouveau ticket#TKT-123 de Ahmed, urgence HIGH" aux 5 meilleurs techs disponibles</p>
+            </div>
+        </div>
+        
+        <!-- KnowledgeBaseService -->
+        <h2 id="kb">9️⃣ KnowledgeBaseService - Base de Connaissances & FAQ</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Gérer une base de connaissances auto-service pour réduire les tickets clients et documenter les solutions (Wiki interne).</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>createArticle</strong> - Écrire nouvel article</div>
+                <div class="method-item">✅ <strong>publishArticle</strong> - Publier pour clients</div>
+                <div class="method-item">✅ <strong>searchByTitle/Keywords</strong> - Chercher solutions</div>
+                <div class="method-item">✅ <strong>incrementViewCount</strong> - Statistique utilisation</div>
+                <div class="method-item">✅ <strong>incrementHelpfulCount</strong> - Marquer "utile"</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p>Admin écrit : "Comment réinstaller Windows 10 en 5 minutes" avec captures. Cliente cherche avant de créer ticket → Résout seul → Pas de ticket créé.</p>
+            </div>
+        </div>
+        
+        <!-- ProviderService -->
+        <h2 id="provider">🔟 ProviderService - Gestion des Prestataires/Techniciens</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Gérer les profils des techniciens/prestataires : disponibilité, spécialisations, tarifs, évaluations.</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>getAvailableProviders</strong> - Techs en libre service</div>
+                <div class="method-item">✅ <strong>getProvidersBySpecialization</strong> - Chercher par domaine</div>
+                <div class="method-item">✅ <strong>getTopRatedProviders</strong> - Meilleurs avis</div>
+                <div class="method-item">✅ <strong>searchProviders</strong> - Recherche avancée (lieu, dispo, rating)</div>
+                <div class="method-item">✅ <strong>updateProviderAvailability</strong> - En ligne/Occupé</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p>Ticket créé à Casablanca pour "Installation Windows" → ProviderService cherche techniciens spécialisés, disponibles, à Casablanca → Top 3 reçoivent notif</p>
+            </div>
+        </div>
+        
+        <!-- RatingService -->
+        <h2 id="rating">1️⃣1️⃣ RatingService - Système d'Évaluation Bidirectionnelle</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Gérer les notes BIDIRECTIONNELLES : Cliente évalue Technicien BUT AUSSI Technicien évalue Cliente.</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>clientRatesProvider</strong> - Cliente donne note au tech</div>
+                <div class="method-item">✅ <strong>providerRatesClient</strong> - Tech donne note au cliente</div>
+                <div class="method-item">✅ <strong>getProviderRating</strong> - Note moyenne du tech</div>
+                <div class="method-item">✅ <strong>getProviderReviewCount</strong> - Nb d'avis reçus</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p>Après intervention terminée :</p>
+                <ul>
+                    <li>Cliente : "Technicien très professionnel ⭐⭐⭐⭐⭐" → Rating du Tech augmente</li>
+                    <li>Technicien : "Cliente très courtoise ⭐⭐⭐⭐" → Rating du Cliente augmente</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- DashboardService -->
+        <h2 id="dashboard">1️⃣2️⃣ DashboardService - Analytics & Statistiques</h2>
+        <div class="service-box">
+            <h3>🎯 Objectif</h3>
+            <p>Fournir un tableau de bord pour l'admin avec statistiques en temps réel sur la plateforme.</p>
+            
+            <div class="methods">
+                <h4>🔧 Méthodes principales</h4>
+                <div class="method-item">✅ <strong>getDashboardStats</strong> - Vue d'ensemble complète</div>
+                <div class="method-item">✅ <strong>getTotalTickets/OpenTickets/ResolvedTickets</strong> - Statut tickets</div>
+                <div class="method-item">✅ <strong>getTotalClients/Providers</strong> - Base utilisateurs</div>
+                <div class="method-item">✅ <strong>getTotalRevenue</strong> - CA total</div>
+                <div class="method-item">✅ <strong>getAverageProviderRating</strong> - Satisfaction moyenne</div>
+            </div>
+            
+            <div class="endpoints">
+                <h4>🌐 Endpoints API</h4>
+                <div class="endpoint-item">GET /api/dashboard/stats - Toutes stats</div>
+                <div class="endpoint-item">GET /api/dashboard/tickets/total - Nb tickets</div>
+                <div class="endpoint-item">GET /api/dashboard/tickets/open - Tickets ouverts</div>
+                <div class="endpoint-item">GET /api/dashboard/revenue/total - Revenus totaux</div>
+            </div>
+            
+            <div class="use-case">
+                <h4>📝 Exemple d'utilisation</h4>
+                <p>Admin consulte tableau de bord le matin :</p>
+                <ul>
+                    <li>Total CA : 45,000 MAD ce mois</li>
+                    <li>321 tickets créés, 298 résolus, 23 en attente</li>
+                    <li>Rating moyen techniciens : 4.7/5</li>
+                    <li>847 clients actifs, 31 technicians</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Architecture Summary -->
+        <h2>🏗️ Architecture & Flux de Données</h2>
+        <div class="service-box">
+            <h3>🔄 Flux Principal : De la Demande à la Résolution</h3>
+            <ol style="margin-left: 20px; line-height: 2;">
+                <li><strong>Cliente</strong> crée un Ticket via <span style="background:#e3f2fd; padding: 2px 8px; border-radius: 3px;">TicketService</span></li>
+                <li><span style="background:#f3e5f5; padding: 2px 8px; border-radius: 3px;">NotificationService</span> alerte techniciens disponibles</li>
+                <li>Admin ou System assigne ticket via <span style="background:#fff3e0; padding: 2px 8px; border-radius: 3px;">TicketAssignmentService</span></li>
+                <li>Technicien et Cliente communiquent via <span style="background:#e8f5e9; padding: 2px 8px; border-radius: 3px;">TicketCommentService</span></li>
+                <li>Technicien résout ticket → <span style="background:#e3f2fd; padding: 2px 8px; border-radius: 3px;">PaymentService</span> demande paiement</li>
+                <li>Évaluation mutuelle via <span style="background:#f3e5f5; padding: 2px 8px; border-radius: 3px;">RatingService</span></li>
+                <li><span style="background:#fff3e0; padding: 2px 8px; border-radius: 3px;">FeedbackService</span> collecte satisfaction</li>
+                <li><span style="background:#e8f5e9; padding: 2px 8px; border-radius: 3px;">DashboardService</span> met à jour analytics</li>
+            </ol>
+        </div>
+        
+        <!-- Technology Stack -->
+        <h2>⚙️ Stack Technologique</h2>
+        <div class="service-box">
+            <h3>Backend</h3>
+            <ul style="margin-left: 20px;">
+                <li><strong>Java 21</strong> - Langage de programmation</li>
+                <li><strong>Spring Boot 4.0.5</strong> - Framework application</li>
+                <li><strong>Spring Data JPA</strong> - Accès base données</li>
+                <li><strong>Lombok</strong> - Réduction boilerplate code</li>
+                <li><strong>MySQL 8.0</strong> - Base données relationnelle</li>
+            </ul>
+            
+            <h3>Architecture</h3>
+            <ul style="margin-left: 20px;">
+                <li><strong>3-Tier Pattern</strong> : Controller → Service → Repository → Entity</li>
+                <li><strong>RESTful API</strong> : Endpoints HTTP standardisés</li>
+                <li><strong>CORS Enabled</strong> : Support frontend external (Flutter, React, etc.)</li>
+            </ul>
+        </div>
+        
+        <!-- Summary Table -->
+        <h2>📊 Tableau Récapitulatif des Services</h2>
+        <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+                <tr style="background: #007bff; color: white;">
+                    <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Service</th>
+                    <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Principale Fonction</th>
+                    <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Rôles</th>
+                    <th style="padding: 12px; text-align: left; border: 1px solid #ddd;">Entités</th>
+                </tr>
+                <tr style="background: #f9f9f9;">
+                    <td style="padding: 12px; border: 1px solid #ddd;">UserService</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Gestion comptes</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">All</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">User</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #ddd;">TicketService</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Demandes service</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Client, Tech</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Ticket</td>
+                </tr>
+                <tr style="background: #f9f9f9;">
+                    <td style="padding: 12px; border: 1px solid #ddd;">NotificationService</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Alertes temps réel</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">All</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Notification</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #ddd;">PaymentService</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Transaction paiements</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Client, Admin</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Payment</td>
+                </tr>
+                <tr style="background: #f9f9f9;">
+                    <td style="padding: 12px; border: 1px solid #ddd;">RatingService</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Évaluations</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Client, Tech</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">User</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #ddd;">DashboardService</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Statistiques</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">Admin</td>
+                    <td style="padding: 12px; border: 1px solid #ddd;">N/A (DTO)</td>
+                </tr>
+            </table>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p>Document généré pour le projet "Assistance Informatique à Domicile (AIT)"</p>
+            <p>Plateforme de service IT type Uber - Solutions technologiques adaptées au marché marocain (Devise: MAD)</p>
+            <p style="margin-top: 20px; font-size: 0.8em;">© 2026 - Tous droits réservés</p>
+        </div>
+    </div>
+</body>
+</html>
