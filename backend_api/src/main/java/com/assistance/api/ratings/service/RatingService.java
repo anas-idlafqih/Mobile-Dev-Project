@@ -23,8 +23,8 @@ public class RatingService {
         Optional<User> provider = userRepository.findById(providerId);
         if (provider.isPresent()) {
             User p = provider.get();
-            Double currentRating = p.getAverageRating();
-            Integer totalReviews = p.getTotalReviews();
+            Double currentRating = p.getAverageRating() != null ? p.getAverageRating() : 0.0;
+            Integer totalReviews = p.getTotalReviews() != null ? p.getTotalReviews() : 0;
             Double newAverage = (currentRating * totalReviews + rating) / (totalReviews + 1);
             p.setAverageRating(newAverage);
             p.setTotalReviews(totalReviews + 1);
@@ -52,8 +52,8 @@ public class RatingService {
         Optional<User> client = userRepository.findById(clientId);
         if (client.isPresent()) {
             User c = client.get();
-            Double currentRating = c.getAverageRating();
-            Integer totalReviews = c.getTotalReviews();
+            Double currentRating = c.getAverageRating() != null ? c.getAverageRating() : 0.0;
+            Integer totalReviews = c.getTotalReviews() != null ? c.getTotalReviews() : 0;
             Double newAverage = (currentRating * totalReviews + rating) / (totalReviews + 1);
             c.setAverageRating(newAverage);
             c.setTotalReviews(totalReviews + 1);

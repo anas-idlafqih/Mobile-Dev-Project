@@ -109,6 +109,20 @@ public class UserService {
     }
     
     /**
+     * Update user availability
+     */
+    public User updateAvailability(Long id, Boolean status) {
+        Optional<User> user = userRepository.findById(id);
+        if (user.isPresent()) {
+            User u = user.get();
+            u.setIsAvailable(status);
+            u.setUpdatedAt(LocalDateTime.now());
+            return userRepository.save(u);
+        }
+        return null;
+    }
+    
+    /**
      * Activate user account
      */
     public User activateUser(Long id) {

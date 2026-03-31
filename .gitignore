@@ -1,0 +1,50 @@
+# Flutter/Dart
+*.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.log
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android
+**/android/*.key
+**/android/local.properties
+**/android/app/build/
+**/android/app/src/main/res/values/secrets.xml
+
+# iOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+
+# Spring Boot / Maven
+target/
+*.jar
+*.war
+.classpath
+.project
+.settings/
+application-dev.properties
+application-prod.properties
+
+# Node
+node_modules/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db

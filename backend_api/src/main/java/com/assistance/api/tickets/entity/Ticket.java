@@ -37,12 +37,16 @@ public class Ticket {
     private String status = "OPEN";
     
     @Column(nullable = false)
+    private String requestMode = "DIRECT"; // "DIRECT" or "BIDDING"
+
+    
+    @Column(nullable = false)
     private String priority = "MEDIUM";
     
     @Column(nullable = false)
     private String severity = "MEDIUM";
     
-    @Column(nullable = false)
+    @Column(nullable = true)
     private String category;
     
     @Column

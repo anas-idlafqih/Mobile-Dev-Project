@@ -22,6 +22,9 @@ public class Payment {
     private Long userId;
     
     @Column(nullable = false)
+    private Long ticketId;
+    
+    @Column(nullable = false)
     private BigDecimal amount;
     
     @Column(nullable = false)

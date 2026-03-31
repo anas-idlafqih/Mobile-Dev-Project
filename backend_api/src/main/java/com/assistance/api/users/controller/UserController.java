@@ -98,4 +98,23 @@ public class UserController {
         }
         return new ResponseEntity<>(HttpStatus.NOT_FOUND);
     }
+    
+    @PutMapping("/{id}/availability")
+    public ResponseEntity<User> setAvailability(@PathVariable Long id, @RequestParam Boolean status) {
+        User updatedUser = userService.updateAvailability(id, status);
+        if (updatedUser != null) {
+            return new ResponseEntity<>(updatedUser, HttpStatus.OK);
+        }
+        return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+    }
+    
+    @GetMapping("/available-technicians")
+    public ResponseEntity<List<User>> getAvailableTechnicians() {
+        // Technically this should be handled in Service and Repository
+        // Doing a quick fetch and filter here for MVP
+        List<User> technicians = userService.getAllUsers().stream()
+                .filter(u -> "TECHNICIEN".equals(u.getRole()) && Boolean.TRUE.equals(u.getIsAvailable()))
+                .toList();
+        return new ResponseEntity<>(technicians, HttpStatus.OK);
+    }
 }

@@ -7,6 +7,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 
 @RestController
@@ -83,10 +84,31 @@ public class TicketController {
     }
     
     @PutMapping("/{id}/resolve")
-    public ResponseEntity<Ticket> resolveTicket(@PathVariable Long id, @RequestBody String resolution) {
+    public ResponseEntity<Ticket> resolveTicket(@PathVariable Long id, @RequestBody Map<String, String> request) {
+        String resolution = request.get("resolution");
         Ticket resolvedTicket = ticketService.resolveTicket(id, resolution);
         if (resolvedTicket != null) {
             return new ResponseEntity<>(resolvedTicket, HttpStatus.OK);
+        }
+        return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+    }
+    
+    @PutMapping("/{id}/start-mission")
+    public ResponseEntity<Ticket> startMission(@PathVariable Long id) {
+        Ticket ticket = ticketService.updateTicketStatus(id, "IN_PROGRESS");
+        if (ticket != null) {
+            return new ResponseEntity<>(ticket, HttpStatus.OK);
+        }
+        return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+    }
+
+    @PutMapping("/{id}/request-bidding")
+    public ResponseEntity<Ticket> requestBidding(@PathVariable Long id, @RequestParam String requestMode) {
+        if ("BIDDING".equals(requestMode)) {
+            Ticket ticket = ticketService.updateTicketStatus(id, "OPEN_FOR_BIDS");
+            if (ticket != null) {
+                return new ResponseEntity<>(ticket, HttpStatus.OK);
+            }
         }
         return new ResponseEntity<>(HttpStatus.NOT_FOUND);
     }
@@ -109,6 +131,24 @@ public class TicketController {
         return new ResponseEntity<>(HttpStatus.NOT_FOUND);
     }
     
+    @PutMapping("/{id}/accept-direct")
+    public ResponseEntity<Ticket> acceptDirectTicket(@PathVariable Long id) {
+        Ticket ticket = ticketService.acceptDirectTicket(id);
+        if (ticket != null) {
+            return new ResponseEntity<>(ticket, HttpStatus.OK);
+        }
+        return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+    }
+    
+    @PutMapping("/{id}/decline-direct")
+    public ResponseEntity<Ticket> declineDirectTicket(@PathVariable Long id) {
+        Ticket ticket = ticketService.declineDirectTicket(id);
+        if (ticket != null) {
+            return new ResponseEntity<>(ticket, HttpStatus.OK);
+        }
+        return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+    }
+
     @DeleteMapping("/{id}")
     public ResponseEntity<Boolean> deleteTicket(@PathVariable Long id) {
         Boolean deleted = ticketService.deleteTicket(id);
